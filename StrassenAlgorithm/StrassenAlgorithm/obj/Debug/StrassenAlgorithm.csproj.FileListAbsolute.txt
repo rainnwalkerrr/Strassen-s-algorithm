@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\bin\Debug\StrassenAlgorithm.exe.config
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\bin\Debug\StrassenAlgorithm.exe
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\bin\Debug\StrassenAlgorithm.pdb
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\obj\Debug\StrassenAlgorithm.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\obj\Debug\StrassenAlgorithm.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\obj\Debug\StrassenAlgorithm.exe
+C:\Users\Admin\source\repos\StrassenAlgorithm\StrassenAlgorithm\obj\Debug\StrassenAlgorithm.pdb
